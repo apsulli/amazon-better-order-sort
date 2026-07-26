@@ -1,0 +1,1 @@
+The single purpose of this extension is to organize and sort Amazon order history items chronologically by expected arrival date across up to 5 pages directly within the user's browser session.

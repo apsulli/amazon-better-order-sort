@@ -1,0 +1,1 @@
+The activeTab permission is required to allow the extension to access order history items and inject the sorting toolbar on the user's active Amazon orders tab when invoked by the user, without requiring broad or unnecessary persistent background permissions.

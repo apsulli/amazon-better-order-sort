@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Sort by Arrival Date (Multi-Page)",
+  "version": "1.2.2",
+  "description": "Sorts Amazon order history items chronologically by expected arrival or delivery date across up to 5 pages.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.amazon.com/*",
+    "https://*.amazon.com/*",
+    "https://www.amazon.co.uk/*",
+    "https://*.amazon.co.uk/*",
+    "https://www.amazon.ca/*",
+    "https://*.amazon.ca/*",
+    "https://www.amazon.de/*",
+    "https://*.amazon.de/*",
+    "https://www.amazon.fr/*",
+    "https://*.amazon.fr/*",
+    "https://www.amazon.it/*",
+    "https://*.amazon.it/*",
+    "https://www.amazon.es/*",
+    "https://*.amazon.es/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.com/your-orders/*",
+        "https://www.amazon.com/your-orders*",
+        "https://www.amazon.com/gp/css/order-history*",
+        "https://www.amazon.com/gp/your-account/order-history*",
+        "https://www.amazon.com/gp/order-history*",
+        "https://www.amazon.com/your-account/order-history*",
+        "https://www.amazon.co.uk/your-orders/*",
+        "https://www.amazon.co.uk/your-orders*",
+        "https://www.amazon.co.uk/gp/css/order-history*",
+        "https://www.amazon.co.uk/gp/your-account/order-history*",
+        "https://www.amazon.ca/your-orders/*",
+        "https://www.amazon.ca/your-orders*",
+        "https://www.amazon.ca/gp/css/order-history*",
+        "https://www.amazon.ca/gp/your-account/order-history*",
+        "https://www.amazon.de/your-orders/*",
+        "https://www.amazon.de/your-orders*",
+        "https://www.amazon.de/gp/css/order-history*",
+        "https://www.amazon.de/gp/your-account/order-history*",
+        "https://www.amazon.fr/your-orders/*",
+        "https://www.amazon.fr/your-orders*",
+        "https://www.amazon.fr/gp/css/order-history*",
+        "https://www.amazon.fr/gp/your-account/order-history*",
+        "https://www.amazon.it/your-orders/*",
+        "https://www.amazon.it/your-orders*",
+        "https://www.amazon.it/gp/css/order-history*",
+        "https://www.amazon.it/gp/your-account/order-history*",
+        "https://www.amazon.es/your-orders/*",
+        "https://www.amazon.es/your-orders*",
+        "https://www.amazon.es/gp/css/order-history*",
+        "https://www.amazon.es/gp/your-account/order-history*",
+        "https://*.amazon.com/your-orders*",
+        "https://*.amazon.com/gp/css/order-history*",
+        "https://*.amazon.com/gp/your-account/order-history*",
+        "https://*.amazon.com/gp/order-history*"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

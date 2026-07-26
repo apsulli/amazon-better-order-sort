@@ -1,0 +1,183 @@
+/* Amazon Better Order Sort Extension Styles */
+
+.amazon-sort-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background-color: #ffffff;
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 10px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 5px rgba(15, 17, 17, 0.05);
+  font-family: "Amazon Ember", Arial, sans-serif;
+  color: #0f1111;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  clear: both;
+}
+
+.amazon-sort-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Primary Sort Button */
+.amazon-sort-btn-primary {
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+  color: #0f1111;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  padding: 6px 14px;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.amazon-sort-btn-primary:hover {
+  background-color: #f7ca00;
+  border-color: #f2c200;
+}
+
+.amazon-sort-btn-primary:active {
+  background-color: #f0b800;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.amazon-sort-btn-primary:disabled {
+  background-color: #f7f7f7;
+  border-color: #e7e7e7;
+  color: #888888;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Secondary Button */
+.amazon-sort-btn-secondary {
+  background-color: #f0f2f2;
+  border: 1px solid #d5d9d9;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+  color: #0f1111;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+  padding: 6px 12px;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.amazon-sort-btn-secondary:hover {
+  background-color: #e3e6e6;
+  border-color: #d5d9d9;
+}
+
+.amazon-sort-btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Status Indicator Chip */
+.amazon-sort-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #565959;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background-color: #f7f8f8;
+  border: 1px solid #e7e9e9;
+}
+
+.amazon-sort-status-chip.active {
+  color: #007185;
+  background-color: #f0f8fa;
+  border-color: #c2e0e5;
+}
+
+.amazon-sort-status-chip.success {
+  color: #007600;
+  background-color: #f2f9f2;
+  border-color: #cce7cc;
+}
+
+/* Loading Spinner */
+.amazon-sort-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #007185;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: amazon-sort-spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes amazon-sort-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Injected Arrival Date Badges on Order Cards */
+.amazon-sort-arrival-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  box-sizing: border-box;
+}
+
+/* 1. Today Badge */
+.amazon-sort-arrival-tag.today {
+  background-color: #fff8e7;
+  color: #b12704;
+  border: 1px solid #c45500;
+}
+
+/* 2. Upcoming Badge */
+.amazon-sort-arrival-tag.upcoming {
+  background-color: #f0f8fa;
+  color: #007185;
+  border: 1px solid #007185;
+}
+
+/* 3. Delivered (Rest) Badge */
+.amazon-sort-arrival-tag.delivered {
+  background-color: #f2f9f2;
+  color: #007600;
+  border: 1px solid #007600;
+}
+
+/* Unknown / Fallback Badge */
+.amazon-sort-arrival-tag.unknown {
+  background-color: #f7f8f8;
+  color: #565959;
+  border: 1px solid #d5d9d9;
+}

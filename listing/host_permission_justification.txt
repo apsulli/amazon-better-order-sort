@@ -1,0 +1,1 @@
+Host permissions for Amazon domains are required to allow the content script to execute on Amazon order history pages and perform same-origin fetch requests to retrieve subsequent order pages (up to 5 pages) within the user's active session.

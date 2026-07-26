@@ -1,0 +1,4 @@
+Selection: No, I am not using remote code.
+
+Justification Statement:
+No remote code is used. All executable JavaScript logic (content.js) and styling (styles.css) are 100% self-contained within the extension package. No scripts, external libraries, or dynamic code strings are loaded or executed from remote servers.
