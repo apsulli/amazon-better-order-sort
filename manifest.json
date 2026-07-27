@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Amazon Sort by Arrival Date (Multi-Page)",
-  "version": "1.2.2",
+  "version": "1.3.0",
   "description": "Sorts Amazon order history items chronologically by expected arrival or delivery date across up to 5 pages.",
   "icons": {
     "16": "icons/icon16.png",

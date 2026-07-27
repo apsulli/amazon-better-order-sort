@@ -181,3 +181,53 @@
   color: #565959;
   border: 1px solid #d5d9d9;
 }
+
+/* Color-Coded Order Card Container Outlines & Fill Highlights */
+.amazon-sort-card {
+  border-radius: 8px !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+  margin-bottom: 16px !important;
+}
+
+/* 1. Delivered Status (Green Outline & Green Fill Highlight) */
+.amazon-sort-card-delivered {
+  border: 2px solid #2e7d32 !important;
+  background-color: rgba(46, 125, 50, 0.08) !important;
+  box-shadow: 0 2px 8px rgba(46, 125, 50, 0.12) !important;
+}
+.amazon-sort-card-delivered .a-box,
+.amazon-sort-card-delivered .a-box-inner,
+.amazon-sort-card-delivered .a-box-header {
+  background-color: transparent !important;
+}
+
+/* 2. Arriving Today Status (Gold / Amber Outline & Fill Highlight) */
+.amazon-sort-card-today {
+  border: 2px solid #d97706 !important;
+  background-color: rgba(217, 119, 6, 0.09) !important;
+  box-shadow: 0 2px 8px rgba(217, 119, 6, 0.12) !important;
+}
+.amazon-sort-card-today .a-box,
+.amazon-sort-card-today .a-box-inner,
+.amazon-sort-card-today .a-box-header {
+  background-color: transparent !important;
+}
+
+/* 3. Upcoming Status (Blue / Cyan Outline & Fill Highlight) */
+.amazon-sort-card-upcoming {
+  border: 2px solid #0288d1 !important;
+  background-color: rgba(2, 136, 209, 0.08) !important;
+  box-shadow: 0 2px 8px rgba(2, 136, 209, 0.12) !important;
+}
+.amazon-sort-card-upcoming .a-box,
+.amazon-sort-card-upcoming .a-box-inner,
+.amazon-sort-card-upcoming .a-box-header {
+  background-color: transparent !important;
+}
+
+/* 4. Unknown / Fallback Status */
+.amazon-sort-card-unknown {
+  border: 1px solid #d5d9d9 !important;
+}
+

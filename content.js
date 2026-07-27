@@ -232,10 +232,11 @@
     if (lowerText.includes('today') || lowerText.includes('out for delivery')) {
       const d = new Date(referenceDate);
       d.setHours(23, 59, 59, 999);
+      const isDelivered = lowerText.includes('delivered');
       return {
         timestamp: d.getTime(),
         label: tightLabel,
-        type: 'today',
+        type: isDelivered ? 'delivered' : 'today',
         categoryRank: 1
       };
     }
@@ -705,9 +706,13 @@
       existingPag.remove();
     }
 
-    // Append sorted nodes with injected arrival badges
+    // Append sorted nodes with injected arrival badges & color-coding
     currentSortedCards.forEach(item => {
       const cardNode = item.node;
+
+      // Apply card color-coding highlight & outline classes
+      cardNode.classList.remove('amazon-sort-card', 'amazon-sort-card-today', 'amazon-sort-card-upcoming', 'amazon-sort-card-delivered', 'amazon-sort-card-unknown');
+      cardNode.classList.add('amazon-sort-card', `amazon-sort-card-${item.dateType || 'unknown'}`);
 
       // Remove existing tag if present
       const oldTag = cardNode.querySelector('.amazon-sort-arrival-tag');
